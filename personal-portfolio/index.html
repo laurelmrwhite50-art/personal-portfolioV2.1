@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Laurel MrWhite is a web developer passionate about technology, programming, AI, cybersecurity, and software development.">
+
+<meta name="keywords" content="Web Developer, HTML, CSS, JavaScript, Portfolio, Frontend Developer, Technology, AI, Cybersecurity">
+
+<meta name="author" content="Laurel MrWhite">
+
+<meta name="robots" content="index, follow">
+
+<meta property="og:title" content="Laurel MrWhite | Web Developer">
+
+<meta property="og:description" content="Modern web developer portfolio showcasing projects, skills, and technology expertise.">
+
+<meta property="og:type" content="website">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MrWhite | Web Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+</head>
+
+<body>
+    
+    <div id="progress-bar"></div>
+    <div id="loader">
+        <div class="loader-circle"></div>
+        <h2>Loading Portfolio...</h2>
+    </div>
+    <header>
+        <nav>
+            <h1>MrWhite</h1>
+
+            <div class="nav-right">
+
+                <button id="theme-toggle">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            
+                <div class="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            
+            </div>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+
+        <div class="hero-container">
+    
+            <div class="hero-image">
+                <img src="assets/images/profile.jpg" alt="Laurel MrWhite">
+            </div>
+    
+            <div class="hero-content">
+    
+                <h2>Hello, I'm</h2>
+    
+                <h1>Laurel MrWhite</h1>
+    
+                <h3>
+                    <span id="typing-text"></span>
+                </h3>
+    
+                <p>
+                    I build modern, responsive websites and enjoy exploring
+                    programming, artificial intelligence,
+                    cybersecurity and software development.
+                </p>
+    
+                <a href="#projects" class="btn">
+                    View My Projects
+                </a>
+                <div class="hero-social">
+
+                    <a href="https://github.com/LaurelMrWhite" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                
+                    <a href="https://linkedin.com/in/LaurelMrWhite" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                
+                    <a href="mailto:laurelmrwhite50@gmail.com">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                
+                </div>
+    
+            </div>
+    
+        </div>
+    
+    </section>
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2 class="counter" data-target="10">0</h2>
+            <p>Projects Built</p>
+        </div>
+        
+        <div class="stat-card">
+            <h2 class="counter" data-target="6">0</h2>
+            <p>Technologies</p>
+        </div>
+        
+        <div class="stat-card">
+            <h2 class="counter" data-target="100">0</h2>
+            <p>Passion for Coding</p>
+        </div>
+        
+        <div class="stat-card">
+            <h2>24/7</h2>
+            <p>Learning</p>
+        </div>
+    
+    </section>
+    
+
+    <section id="about" class="about">
+
+        <div class="about-container">
+
+            <h2>About Me</h2>
+
+            <p>
+                I'm a passionate web developer who enjoys building modern,
+                responsive, and user-friendly websites.
+
+                My interests go beyond web development—I love exploring
+                artificial intelligence, cybersecurity, software engineering,
+                and emerging technologies.
+
+                I enjoy solving problems through code and continuously learning
+                new tools and technologies to improve my skills.
+            </p>
+            <a href="assets/resume/Laurel_MrWhite_CV.pdf
+            " download class="btn">
+                <i class="fa-solid fa-download"></i> Download CV
+            </a>
+
+        </div>
+
+    </section>
+
+    
+<section id="skills" class="skills hidden">
+
+    <div class="skills-container">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>HTML5</h3>
+                <p>Building semantic and accessible web pages.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS3</h3>
+                <p>Creating responsive and modern user interfaces.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Developing interactive and dynamic web applications.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Git & GitHub</h3>
+                <p>Version control and project collaboration.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Responsive Design</h3>
+                <p>Building websites that work on all screen sizes.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Problem Solving</h3>
+                <p>Finding efficient solutions through logical thinking.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<section id="projects" class="projects hidden">
+
+    <div class="projects-container">
+
+        <h2>Featured Projects</h2>
+
+        <div class="project-filters">
+
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="javascript">JavaScript</button>
+            <button class="filter-btn" data-filter="ui">UI Design</button>
+
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card" data-category="web javascript">
+
+                <div class="project-image-container">
+
+                    <img src="assets/images/projects/school-fees.png"
+                         alt="School Fees Management System"
+                         class="project-image">
+                
+                    <div class="project-overlay">
+                        <span>View Project</span>
+                    </div>
+                
+                </div>
+                <h3>School Fees Management System</h3>
+
+                <p>
+                    A web application designed to help schools manage
+                    student fee payments, balances, and financial records.
+                </p>
+
+                <div class="project-tech">
+                    HTML • CSS • JavaScript
+                </div>
+
+                <div class="project-buttons">
+
+                    <button class="details-btn">
+                        <i class="fa-solid fa-circle-info"></i>
+                        Details
+                    </button>
+                
+                    <a href="https://your-project.vercel.app"
+                    target="_blank"
+                    class="live-btn">
+                        <i class="fa-solid fa-up-right-from-square"></i>
+                        Live Demo
+                    </a>
+                
+                    <a href="#" class="github-btn">
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </a>
+                
+                </div>
+
+</section>
+<section id="technologies" class="technologies hidden">
+
+    <div class="technologies-container">
+
+        <h2>Technologies I Use</h2>
+
+        <div class="tech-grid">
+
+            <div class="tech-card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+
+            <div class="tech-card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+
+            <div class="tech-card">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+
+            <div class="tech-card">
+                <i class="fa-brands fa-git-alt"></i>
+                <h3>Git</h3>
+            </div>
+
+            <div class="tech-card">
+                <i class="fa-brands fa-github"></i>
+                <h3>GitHub</h3>
+            </div>
+
+            <div class="tech-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>VS Code</h3>
+            </div>
+
+        </div>
+
+    </div>
+    
+
+</section>
+<section class="learning hidden">
+
+    <div class="learning-container">
+
+        <h2>Currently Learning</h2>
+
+        <div class="learning-grid">
+
+            <div class="learning-card">
+                <i class="fa-brands fa-react"></i>
+                <h3>React</h3>
+                <p>Learning modern component-based frontend development.</p>
+            </div>
+
+            <div class="learning-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>Databases</h3>
+                <p>Learning MySQL and database design for web applications.</p>
+            </div>
+
+            <div class="learning-card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Cybersecurity</h3>
+                <p>Exploring web security and ethical hacking fundamentals.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="services" class="services">
+
+    <div class="services-container">
+
+        <h2>My Services</h2>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Web Development</h3>
+                <p>
+                    Building fast, responsive, and modern websites using
+                    HTML, CSS, and JavaScript.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>Responsive Design</h3>
+                <p>
+                    Creating websites that look great on desktops,
+                    tablets, and smartphones.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Frontend Development</h3>
+                <p>
+                    Developing clean, interactive user interfaces with
+                    modern web technologies.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</section>
+<section id="testimonials" class="testimonials hidden">
+
+    <div class="testimonials-container">
+
+        <h2>Testimonials</h2>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+            
+                <p>
+                    "Laurel is passionate about technology and always delivers clean,
+                    organized work."
+                </p>
+            
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            
+                <h4>— Collaborator</h4>
+            
+            </div>
+
+            <div class="testimonial-card">
+
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+            
+                <p>
+                    "Best Cyber Tycoon of all times."
+                </p>
+            
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            
+                <h4>— Mentor@tawandaTitus</h4>
+            
+            </div>
+            </div>
+
+            <div class="testimonial-card">
+
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+            
+                <p>
+                    "Laurel MrWhite — turning imagination into technology and dreams into reality."
+                </p>
+            
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+            
+                <h4>— Future Client</h4>
+            
+            </div>
+
+</section>
+<section id="contact" class="contact">
+
+    <div class="contact-container">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            I'm always open to discussing new projects, opportunities,
+            or simply connecting with other developers.
+        </p>
+
+        <div class="contact-info">
+
+            <p><i class="fa-solid fa-envelope"></i> laurelmrwhite50@gmail.com</p>
+
+            <p><i class="fa-brands fa-github"></i> LaurelMrWhite</p>
+
+            <p><i class="fa-brands fa-linkedin"></i> laurelmrwhite</p>
+            <p><i class="fa-brands fa-tiktok"></i>laurelmrwhite</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <div class="footer-container">
+
+        <h3>Laurel MrWhite</h3>
+
+        <p>
+            Building modern websites with creativity, technology, and clean code.
+        </p>
+
+        <div class="footer-social">
+
+            <a href="#"><i class="fa-brands fa-github"></i></a>
+
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+
+            <a href="mailto:laurelmrwhite50@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.tiktok.com/@laurelmrwhite591"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://wa.me/263781671958?text=Hi%20Laurel"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/LaurelMrWhite"><i class="fa-brands fa-facebook"></i></a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Laurel MrWhite. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+<script src="script.js"></script>
+<button id="back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+<div id="project-modal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close-modal">&times;</span>
+
+        <h2>School Fees Management System</h2>
+
+        <p>
+            This project helps schools manage student fees, track payments,
+            monitor outstanding balances, and organize financial records
+            through a modern web interface.
+        </p>
+
+        <h3>Technologies Used</h3>
+
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+        </ul>
+
+    </div>
+
+</div>
+<div class="cursor-glow">
+    
+</div>
+
+</body>
+</html>
